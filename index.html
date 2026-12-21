@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrabhatChaubey — Food &amp; Cafe Visual Storyteller</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- A. Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Prabhat<span>Chaubey</span></a>
+      <a href="#contact" class="btn btn-primary btn-sm">Book Collab</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- B. Immersive Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Food &amp; Cafe Visual Storyteller</span>
+          <h1>Turning your cafe’s signature pours into packed weekend tables.</h1>
+          <p class="hero-sub">
+            Cinematic 9:16 Reels, beat-synced storytelling, and hyper-local Pune foodie reach designed for cafes, roasters, and dessert bars.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Book a Shoot</a>
+            <a href="#reels" class="btn-ghost">Watch Showreel ↓</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="video-mockup" id="heroVideoCard">
+            <div class="video-badge-top">📍 Shot in Pune</div>
+            <div class="video-placeholder">
+              <div class="placeholder-overlay">
+                <p class="reel-caption">Pour-Over &amp; Sourdough<br /><span>22s Beat-Synced Reel</span></p>
+              </div>
+            </div>
+            <button type="button" class="video-toggle" id="videoToggleBtn" aria-label="Toggle Mute">
+              🔇 Muted
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. Bento-Grid Metrics & Cafe Collaborations -->
+    <section class="section" id="metrics">
+      <div class="container">
+        <div class="bento-grid">
+          <div class="bento-card bento-wide">
+            <span class="kpi-label">Organic Reach (Last 90 Days)</span>
+            <div class="kpi-value">1.2M+</div>
+            <p class="kpi-desc">Views generated across local F&amp;B Reels in Pune.</p>
+          </div>
+
+          <div class="bento-card">
+            <span class="kpi-label">Avg. Engagement</span>
+            <div class="kpi-value">4.8%</div>
+            <p class="kpi-desc">Saves &amp; shares per Reel.</p>
+          </div>
+
+          <div class="bento-card">
+            <span class="kpi-label">Local Partners</span>
+            <div class="kpi-value">25+</div>
+            <p class="kpi-desc">Roasters, bakeries &amp; dessert bars.</p>
+          </div>
+        </div>
+
+        <!-- Monochrome SVG Cafe Logos Strip -->
+        <div class="partners-card">
+          <span class="partners-label">TRUSTED BY PUNE’S FAVOURITES</span>
+          <div class="partners-logos">
+            <!-- 1. Roast & Grain -->
+            <a href="#reels" class="logo-item" aria-label="Roast & Grain">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                <path d="M12 2c-3 4-3 16 0 20"/>
+              </svg>
+              <span>ROAST &amp; GRAIN</span>
+            </a>
+
+            <!-- 2. Bloom Bakery -->
+            <a href="#reels" class="logo-item" aria-label="Bloom Bakery">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3c-1.5 3-1.5 6 0 9 1.5-3 1.5-6 0-9z"/>
+                <path d="M12 12c-3-1.5-6-1.5-9 0 3 1.5 6 1.5 9 0z"/>
+                <path d="M12 12c3-1.5 6-1.5 9 0-3 1.5-6 1.5-9 0z"/>
+                <path d="M12 12c-1.5 3-1.5 6 0 9 1.5-3 1.5-6 0-9z"/>
+              </svg>
+              <span style="font-style: italic; font-weight: 500; letter-spacing: 0.02em;">Bloom</span>
+            </a>
+
+            <!-- 3. Koregaon Brew Co. -->
+            <a href="#reels" class="logo-item" aria-label="Koregaon Brew Co.">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                <line x1="6" x2="6" y1="2" y2="4"/>
+                <line x1="10" x2="10" y1="2" y2="4"/>
+                <line x1="14" x2="14" y1="2" y2="4"/>
+              </svg>
+              <span>KOREGAON BREW</span>
+            </a>
+
+            <!-- 4. Mellow Matcha -->
+            <a href="#reels" class="logo-item" aria-label="Mellow Matcha">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8"/>
+                <path d="M12 8v8M8 12h8"/>
+              </svg>
+              <span style="letter-spacing: 0.14em; font-size: 11px;">MELLOW</span>
+            </a>
+
+            <!-- 5. Deccan Dessert Bar -->
+            <a href="#reels" class="logo-item" aria-label="Deccan Dessert Bar">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/>
+                <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/>
+                <path d="M2 21h20"/>
+                <path d="M12 7v4"/>
+                <circle cx="12" cy="5" r="2"/>
+              </svg>
+              <span>DECCAN BAR</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Horizontal Scrolling Portfolio Carousel -->
+    <section class="section" id="reels">
+      <div class="container">
+        <div class="section-header">
+          <h2>Selected Reels</h2>
+          <span class="scroll-hint">Swipe →</span>
+        </div>
+
+        <div class="carousel">
+          <article class="reel-card">
+            <span class="reel-stat">142K views</span>
+            <div class="reel-scrim">
+              <h3>Deccan Dessert Bar</h3>
+              <p>Winter Strawberry Launch • 22s Reel</p>
+            </div>
+          </article>
+
+          <article class="reel-card reel-2">
+            <span class="reel-stat">98K views</span>
+            <div class="reel-scrim">
+              <h3>Roast &amp; Grain</h3>
+              <p>Cold Brew Pour • 18s Reel</p>
+            </div>
+          </article>
+
+          <article class="reel-card reel-3">
+            <span class="reel-stat">215K views</span>
+            <div class="reel-scrim">
+              <h3>Bloom Bakery</h3>
+              <p>Croissant Lamination • 25s Reel</p>
+            </div>
+          </article>
+
+          <article class="reel-card reel-4">
+            <span class="reel-stat">84K views</span>
+            <div class="reel-scrim">
+              <h3>Mellow Matcha</h3>
+              <p>Ceremonial Whisk • 20s Reel</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Pricing & Partnership Packages -->
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="section-header">
+          <h2>Partnership Packages</h2>
+          <p class="section-sub">Transparent rates built for local cafes and seasonal launches.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Tier 1 -->
+          <div class="price-card">
+            <h3>The Tasting Reel</h3>
+            <p class="price-desc">Ideal for spotlighting one signature dish or drink.</p>
+            <div class="price-amount">₹3,000 <span>/ reel</span></div>
+            <ul class="feature-list">
+              <li>1× 20–25s vertical Reel</li>
+              <li>Warm editorial colour grade</li>
+              <li>Raw cut preview &amp; 1 revision</li>
+            </ul>
+            <a
+              href="mailto:prabhatchaubey2000@gmail.com?subject=The%20Tasting%20Reel%20Enquiry"
+              class="btn btn-outline"
+            >
+              Select Tasting Reel
+            </a>
+          </div>
+
+          <!-- Tier 2 (Highlighted) -->
+          <div class="price-card price-featured">
+            <span class="popular-badge">Most Popular</span>
+            <h3>Cafe Launch Story</h3>
+            <p class="price-desc">Built for new cafe openings &amp; seasonal menus.</p>
+            <div class="price-amount">₹4,000 <span>/ reel</span></div>
+            <ul class="feature-list">
+              <li>2× beat-synced Reels (4K vertical)</li>
+              <li>10× high-res edited photos</li>
+              <li>Full usage rights for paid ads</li>
+              <li>1× IG Story takeover w/ link sticker</li>
+            </ul>
+            <a
+              href="mailto:prabhatchaubey2000@gmail.com?subject=Cafe%20Launch%20Story%20Enquiry"
+              class="btn btn-primary"
+            >
+              Choose Launch Story
+            </a>
+          </div>
+
+          <!-- Tier 3 -->
+          <div class="price-card">
+            <h3>Monthly Retainer</h3>
+            <p class="price-desc">Consistent storytelling that keeps your feed alive.</p>
+            <div class="price-amount">₹20,000 <span>/ month</span></div>
+            <ul class="feature-list">
+              <li>4× Reels per month</li>
+              <li>Seasonal menu &amp; event coverage</li>
+              <li>Full usage rights for paid ads</li>
+            </ul>
+            <a
+              href="mailto:prabhatchaubey2000@gmail.com?subject=Monthly%20Retainer%20Enquiry"
+              class="btn btn-outline"
+            >
+              Select Monthly Retainer
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Minimalist Contact Form -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="contact-header">
+            <h2>Contact Prabhat</h2>
+            <p>Reach out directly or send a collaboration enquiry below.</p>
+          </div>
+
+          <div class="contact-card">
+            <div class="direct-contact" aria-label="Direct contact details">
+              <a href="tel:+917770098538" class="contact-link">
+                <span class="contact-icon" aria-hidden="true">☎</span>
+                <span>
+                  <strong>Call / WhatsApp</strong>
+                  <span>+91 77700 98538</span>
+                </span>
+              </a>
+              <a href="mailto:prabhatchaubey2000@gmail.com" class="contact-link">
+                <span class="contact-icon" aria-hidden="true">✉</span>
+                <span>
+                  <strong>Email</strong>
+                  <span>prabhatchaubey2000@gmail.com</span>
+                </span>
+              </a>
+              <a href="https://instagram.com/prabhatchaubey" class="contact-link" target="_blank" rel="noopener noreferrer">
+                <span class="contact-icon" aria-hidden="true">◎</span>
+                <span>
+                  <strong>Instagram</strong>
+                  <span>@prabhatchaubey</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 PrabhatChaubey • Pune, India</p>
+      <a href="mailto:prabhatchaubey2000@gmail.com">prabhatchaubey2000@gmail.com</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
