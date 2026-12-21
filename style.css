@@ -381,7 +381,7 @@ h1, h2, h3, .logo, .kpi-value, .price-amount {
 
 .meridian-logo img {
   display: block;
-  width: auto;
+  width: 150px;
   height: 32px;
   max-width: 150px;
   object-fit: contain;
