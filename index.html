@@ -43,10 +43,19 @@
         <div class="hero-visual">
           <div class="video-mockup" id="heroVideoCard">
             <div class="video-badge-top">📍 Shot in Pune</div>
-            <div class="video-placeholder">
-              <div class="placeholder-overlay">
-                <p class="reel-caption">Pour-Over &amp; Sourdough<br /><span>22s Beat-Synced Reel</span></p>
-              </div>
+            <video
+              id="heroVideo"
+              class="hero-video"
+              src="assets/Coast24K-web.mp4"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="metadata"
+              aria-label="Coast24K showreel"
+            ></video>
+            <div class="video-placeholder" aria-hidden="true">
+              <p class="reel-caption">Pour-Over &amp; Sourdough<br /><span>22s Beat-Synced Reel</span></p>
             </div>
             <button type="button" class="video-toggle" id="videoToggleBtn" aria-label="Toggle Mute">
               🔇 Muted
