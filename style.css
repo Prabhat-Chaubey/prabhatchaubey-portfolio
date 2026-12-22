@@ -397,6 +397,13 @@ h1, h2, h3, .logo, .kpi-value, .price-amount {
   object-fit: contain;
 }
 
+.coast24k-logo img {
+  display: block;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
 /* Reels Carousel */
 .carousel {
   display: flex;
