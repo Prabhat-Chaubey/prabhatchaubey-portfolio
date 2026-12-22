@@ -232,7 +232,7 @@ h1, h2, h3, .logo, .kpi-value, .price-amount {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .reel-caption {
